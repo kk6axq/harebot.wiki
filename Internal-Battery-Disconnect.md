@@ -1,4 +1,3 @@
-# Internal Battery Disconnect
 The iRobot Create 2 has an internal 14.4V 3000mAh NiMh battery. This battery has plenty of power for 2+ hours of operation, but unfortunately, the internal circuitry can drain the battery in a day or two when the robot is left off. To combat this, the robot has an internal disconnect on the battery consisting of a piece of paper sandwiched between two pieces of foil that can be connected or disconnected to disconnect or connect the battery. This enables a longer "shelf life" because the battery drain is limited to the battery's natural discharge. 
 
 ### Materials required:
