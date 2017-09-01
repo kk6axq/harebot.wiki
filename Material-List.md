@@ -9,7 +9,7 @@
 2. 5V 5A Power Regulator from [here](https://www.pololu.com/product/2851)
 3. 12V 3000mAh NiMh battery from [here](https://www.pitsco.com/TETRIX-12-Volt-Rechargeable-NiMH-Battery-Pack)
 4. Tamiya Female Power Connector similar to [this](www.amazon.com/Tamiya-Male-Female-150mm-Venom/dp/B000HKEVH6/)
-
+5. JST Female and Male connector set from [here](www.amazon.com/gp/product/B00E7MXA2W/)
 ### For frame:
 1. 1x Tetrix 288mm Channel PN#39068
 2. 3x Tetrix 64mmx192mm Flate Plate PN#39073
