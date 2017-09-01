@@ -1,5 +1,3 @@
-# Material List
-
 ### For the robot core:
 1. iRobot Create from [here](http://www.irobot.com/About-iRobot/STEM/Create-2.aspx)
 2. Microsoft XBOX Kinect(model 1473)
@@ -10,7 +8,7 @@
 1. Buck Boost power regulator from [here](www.amazon.com/gp/product/B00SM3UALQ/)
 2. 5V 5A Power Regulator from [here](https://www.pololu.com/product/2851)
 3. 12V 3000mAh NiMh battery from [here](https://www.pitsco.com/TETRIX-12-Volt-Rechargeable-NiMH-Battery-Pack)
-4.Tamiya Female Power Connector similar to [this](www.amazon.com/Tamiya-Male-Female-150mm-Venom/dp/B000HKEVH6/)
+4. Tamiya Female Power Connector similar to [this](www.amazon.com/Tamiya-Male-Female-150mm-Venom/dp/B000HKEVH6/)
 
 ### For frame:
 1. 1x Tetrix 288mm Channel PN#39068
@@ -29,9 +27,9 @@
 14. 6x Tetrix 1" Stand Offs PN#39102
  
 ### For internal battery disconnect:
-1. Thin wire(>20ga)
+1. 3 feet(1m) 20ga wire
 2. Aluminum foil(2 sq. in.)
 3. Small piece of paper
 4. Double sided tape
 5. Female and Male Connector Set(Any type, 0.1 inch pin headers work well)
- 
+6. Heat Shrink Tubing
